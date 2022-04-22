@@ -39,17 +39,17 @@ xcode-select -p
 
 install:
 ```
-sudo /bin/sh -c "$(curl -fsSL https://raw.githubusercontent.com/AloneMonkey/MonkeyDev/master/bin/md-install)"
+sudo /bin/sh -c "$(curl -fsSL https://raw.githubusercontent.com/thinkq/MonkeyDev/master/bin/md-install)"
 ```
 
 uninstall:
 ```
-sudo /bin/sh -c "$(curl -fsSL https://raw.githubusercontent.com/AloneMonkey/MonkeyDev/master/bin/md-uninstall)"
+sudo /bin/sh -c "$(curl -fsSL https://raw.githubusercontent.com/thinkq/MonkeyDev/master/bin/md-uninstall)"
 ```
 
 update:
 ```
-sudo /bin/sh -c "$(curl -fsSL https://raw.githubusercontent.com/AloneMonkey/MonkeyDev/master/bin/md-update)"
+sudo /bin/sh -c "$(curl -fsSL https://raw.githubusercontent.com/thinkq/MonkeyDev/master/bin/md-update)"
 ```
 
 Restart Xcode after installed/updated.
